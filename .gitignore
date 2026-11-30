@@ -1,0 +1,52 @@
+# Compiled Java files
+*.class
+
+# Java archives
+*.jar
+*.war
+*.ear
+
+# Build directories
+build/
+out/
+target/
+bin/
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*~
+
+# Visual Studio Code
+.vscode/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+__MACOSX/
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# Environment files
+.env
+
+# Compressed archives
+*.zip
+*.tar
+*.tar.gz
